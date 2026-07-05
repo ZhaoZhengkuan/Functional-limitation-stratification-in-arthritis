@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated manuscript."
+title: "Interpretable Risk Stratification for Severe Physical Functional Limitation in Adults With Arthritis Using Routinely Available NHANES Variables"
+abstract: >-
+  Reproducible analysis code for an interpretable, non-proximal machine-learning
+  model that risk-stratifies severe physical functional limitation in adults with
+  doctor-diagnosed arthritis using routinely available NHANES variables, including
+  temporal validation, calibration, decision-curve analysis, subgroup performance,
+  SHAP/permutation interpretability, and an updated-cycle FNQ440 bridge analysis.
+authors:
+  - name: "The study authors"
+license: MIT
+keywords:
+  - NHANES
+  - arthritis
+  - physical functional limitation
+  - clinical prediction model
+  - interpretable machine learning
+  - calibration
+  - decision curve analysis
+version: "1.0.0"
+date-released: "2026-06-15"
